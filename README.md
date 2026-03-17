@@ -1,0 +1,1 @@
+# terraform-dynamodb-2.5
